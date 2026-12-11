@@ -1,6 +1,7 @@
 # Web Scraper Pro
 
 A Python-based web scraping application with a graphical user interface (GUI). It extracts website data and exports the results into CSV, Excel, and JSON formats.
+![Web Scraper Pro GUI](screenshots/main-gui.png)
 
 ## Features
 
